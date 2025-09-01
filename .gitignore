@@ -5,12 +5,13 @@ __pycache__/
 *.pyd
 *.db
 *.sqlite3
+*.env
 
 # Virtual env
 env/
 .env/
 
-# OS
+
 .DS_Store
 Thumbs.db
 
