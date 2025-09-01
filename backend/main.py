@@ -8,8 +8,7 @@ from langchain.text_splitter import RecursiveCharacterTextSplitter
 from langchain.vectorstores import FAISS
 from langchain.embeddings.openai import OpenAIEmbeddings
 import os
-from dotenv import load_dotenv
-load_dotenv()
+
 
 
 # Initialize FastAPI
